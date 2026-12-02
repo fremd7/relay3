@@ -1,0 +1,8 @@
+{
+  "name": "claude-code-tokenrouter-gateway",
+  "description": "Vercel gateway that lets Claude Code speak the Anthropic Messages protocol through TokenRouter with a fixed model.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
